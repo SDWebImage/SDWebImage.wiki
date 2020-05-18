@@ -225,7 +225,7 @@ Do not hesitate to add yours.
 - [iGNANT](https://itunes.apple.com/de/app/ignant/id500183975?mt=8)
 - [iHipster](https://itunes.apple.com/us/app/ihipster/id562859492)
 - [moeFM ACG](https://itunes.apple.com/us/app/meng-foufm-dai-ni-chang-xiang/id584640555?mt=8)
-- [musiXmatch lyrics player](https://itunes.apple.com/us/app/musixmatch-lyrics-player/id448278467?l=en&mt=8)
+- [Musixmatch Lyrics Finder](https://itunes.apple.com/us/app/musixmatch-lyrics-player/id448278467?l=en&mt=8)
 - [myUwindsor](http://www.uwindsor.ca)
 - [phonetrait](http://apps.paulsteinhilber.de/phonetrait) ([App Store](http://itunes.apple.com/app/phonetrait/id479472176?ign-mpt=uo%3D6&mt=8))
 - [picdumps](https://itunes.apple.com/de/app/picdumps-your-daily-dose-picdumps/id733115655?mt=8)
