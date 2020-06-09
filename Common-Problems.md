@@ -59,6 +59,7 @@ So, try to reduce both resolution and channel as much as you can.
   1. Best: Optimize image resolution on server, before sending to client
   2. Use [SDWebImageScaleDownLargeImages](https://sdwebimage.github.io/Enums/SDWebImageOptions.html#/c:@E@SDWebImageOptions@SDWebImageScaleDownLargeImages) option
   3. Use Resize [Image Transformer](https://github.com/SDWebImage/SDWebImage/wiki/Advanced-Usage#image-transformer-50) to scale down
+  4. Use `.thumbnailPixelSize` context option to use [Thumbnail Decoding](https://github.com/SDWebImage/SDWebImage/wiki/Advanced-Usage#thumbnail-decoding-550), which does not allocate original image buffer size, but only with your thumbnail size. For example, if you want to load a image which have 10000*10000 pixels, use thumbnail at 1000*1000 pixels can save RAM from 381MB to 3.8MB.
 
 #### Use SDAnimatedImageView to play animated image
 
