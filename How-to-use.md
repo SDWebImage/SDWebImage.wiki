@@ -117,7 +117,7 @@ NSArray<NSURL> *imageURLs;
 
 ```swift
 let imageURLs: [URL]
-SDWebImagePrefetcher.shared.prefetchURLs(urls, progress: { (noOfFinishedUrls, noOfTotalUrls) in
+SDWebImagePrefetcher.shared.prefetchURLs(imageURLs, progress: { (noOfFinishedUrls, noOfTotalUrls) in
     // prefetch progress changed
 }) { (noOfFinishedUrls, noOfSkippedUrls) in
     // all provided urls prefetched
