@@ -83,7 +83,8 @@ Since SDWebImage support 4 different install ways. This may be a challenge for m
 5. Check the right side `Target Membership` for new source file. Change to `Public` (If you add private APIs, change to `Private`)
 6. Click on the top `SDWebImage.xcodeproj`. Goto the `Build Phase` tab
 7. Choose `SDWebImage static` target's `Copy Headers` build phase, add your new header into the file list
-8. Open `SDWebImage.h`, add one new line `#import <SDWebImage/XXX.h>` with your class header name (If you add private APIs, don't do this)
+8. Run terminal from git root directory, tap `ln -s SDWebImage/Core/XXX.h SDWebImage/include/SDWebImage/XXX.h`. This is used for SwiftPM support (If you add private APIs, don't do this)
+9. Open `SDWebImage.h`, add one new line `#import <SDWebImage/XXX.h>` with your class header name (If you add private APIs, don't do this)
 
 <img src="https://user-images.githubusercontent.com/6919743/65586966-a282c880-dfb7-11e9-9ae0-364393bedef0.jpg" width=960 />
 
