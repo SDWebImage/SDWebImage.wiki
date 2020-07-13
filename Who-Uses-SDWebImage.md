@@ -258,4 +258,4 @@ Do not hesitate to add yours.
 - [明德在线](http://e.mingde.com/aboutPay/showAboutPay.do?pid=5217) 
 - [OrderEra](itms-apps://itunes.apple.com/app/id1271509188)
 - [SEPHORA](https://apps.apple.com/cn/app/丝芙兰sephora/id561859697?mt=8)
-- [Я дома] (https://apps.apple.com/ru/app/я-дома-аренда-квартир/id1505246869) - Аренда недвижимости в Москве и Подмосковье
+- [Я дома](https://apps.apple.com/ru/app/я-дома-аренда-квартир/id1505246869) - Аренда недвижимости в Москве и Подмосковье
