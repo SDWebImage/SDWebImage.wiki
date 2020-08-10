@@ -161,3 +161,22 @@ self.imageView.sd_setImage(with: url, completed: { [weak self] (image, error, ca
     self?.imageView.image = image
 })
 ```
+
+### Behavior about async/sync control for cache
+SDWebImage supports to load images into your view site, but however, UIKit have the behavior to only render the last state in the same runloop. See more about this behavior: [Understanding UIKit Rendering](https://developer.apple.com/videos/play/wwdc2011/121/)
+
+Because of this, there may be something complicated use case when query synchronously or asynchronously. SDWebImage provide 3 options can control all the behavior you need, though it's a little confused. Here I list the result by combining these 3 options. More clear.
+
++ `SDWebImageQueryMemoryData`: means we want image data, but not care about it's async or sync
++ `SDWebImageQueryMemoryDataSync`: means we want image data, and it must be sync when data from memory, must be combined with `SDWebImageQueryMemoryDataSync` at the same time.
++ `SDWebImageQueryDiskDataSync`: means we want image data, and it must be sync when data from disk
+
+Options | Memory hit data | Memory miss data
+-- | -- | --
+0 | nil | async
+QueryMemoryDataSync (invalid) | nil | async
+QueryDiskDataSync | nil | sync
+QueryMemoryData | async | async
+QueryMemoryData + QueryMemoryDataSync | sync | async
+QueryMemoryData + QueryDiskDataSync | async | sync
+QueryMemoryData + QueryMemoryDataSync + QueryDiskDataSync | sync | sync
