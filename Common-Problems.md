@@ -168,7 +168,7 @@ SDWebImage supports to load images into your view site, but however, UIKit have 
 Because of this, there may be something complicated use case when query synchronously or asynchronously. SDWebImage provide 3 options can control all the behavior you need, though it's a little confused. Here I list the result by combining these 3 options. More clear.
 
 + `SDWebImageQueryMemoryData`: means we want image data, but not care about it's async or sync
-+ `SDWebImageQueryMemoryDataSync`: means we want image data, and it must be sync when data from memory, must be combined with `SDWebImageQueryMemoryDataSync` at the same time.
++ `SDWebImageQueryMemoryDataSync`: means we want image data, and it must be sync when data from memory, must be combined with `SDWebImageQueryMemoryData`
 + `SDWebImageQueryDiskDataSync`: means we want image data, and it must be sync when data from disk
 
 Options | Memory hit data | Memory miss data
