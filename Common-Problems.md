@@ -236,14 +236,13 @@ imageView.sd_setImage(with: url) { (image, error, _, _) in
         return
     }
     // Use the response and metrics
-    let response = token.response
-    if let response = response as? HTTPURLResponse {
-        print("Response Headers: %@", response.allHeaderFields)
-        print("Response Status: %ld", response.statusCode)
+    if let response = token.response as? HTTPURLResponse {
+        print("Response Headers: \(response.allHeaderFields)")
+        print("Response Status: \(response.statusCode)")
     }
     if #available(iOS 10.0, *) {
         if let metrics = token.metrics {
-            print("Metrics: %@ download in (%f) seconds", url.absoluteString , metrics.taskInterval.duration)
+            print("Metrics: \(url.absoluteString) download in (\(metrics.taskInterval.duration)) seconds")
         }
     }
 }
