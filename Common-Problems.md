@@ -189,7 +189,7 @@ But some users need to grab the underlaying information of HTTP response, or mon
 
 Firstly, you need to get the [SDWebImageCombinedOperation](https://sdwebimage.github.io/SDWebImage/Classes/SDWebImageCombinedOperation.html). You can do this via operation key, or keep the return value from View Category API.
 
-Next, there is one `loaderOperation` property. If you use `SDWebImageDownloader` as loader to load HTTP URL, then you can cast that into the actual [SDWebImageDownloadToken.html](https://sdwebimage.github.io/SDWebImage/Classes/SDWebImageDownloadToken.html) class. (For other loader like Firebase, check their API documentation)
+Next, there is one `loaderOperation` property. If you use `SDWebImageDownloader` as loader to load HTTP URL, then you can cast that into the actual [SDWebImageDownloadToken](https://sdwebimage.github.io/SDWebImage/Classes/SDWebImageDownloadToken.html) class. (For other loader like Firebase, check their API documentation)
 
 Finally you can just grab the `response` and `metrics`.
 
