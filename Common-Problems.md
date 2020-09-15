@@ -180,3 +180,71 @@ QueryMemoryData | async | async
 QueryMemoryData + QueryMemoryDataSync | sync | async
 QueryMemoryData + QueryDiskDataSync | async | sync
 QueryMemoryData + QueryMemoryDataSync + QueryDiskDataSync | sync | sync
+
+### Retrieve HTTP response/metrics from Top Level API
+
+In general, SDWebImage's loading system, do not care whether the image is downloaded from network (via `SDWebImageDownloader`), or even from extra resource like Photos (via [SDImagePhotosLoader](https://github.com/SDWebImage/SDWebImagePhotosPlugin)), Firebase (via [FUIStorageImageLoader](https://github.com/firebase/FirebaseUI-iOS)). So there is no something like `NSURLResponse` or `NSURLSessionTaskMetrics` inside the current 5.x completion block. (Note this design may be changed in the future)
+
+But some users need to grab the underlaying information of HTTP response, or monitor the HTTP loading metrics. Here we provide one possible solution for this task:
+
+Firstly, you need to get the [SDWebImageCombinedOperation](https://sdwebimage.github.io/SDWebImage/Classes/SDWebImageCombinedOperation.html). You can do this via operation key, or keep the return value from View Category API.
+
+Next, there is one `loaderOperation` property. If you use `SDWebImageDownloader` as loader to load HTTP URL, then you can cast that into the actual [SDWebImageDownloadToken.html](https://sdwebimage.github.io/SDWebImage/Classes/SDWebImageDownloadToken.html) class. (For other loader like Firebase, check their API documentation)
+
+Finally you can just grab the `response` and `metrics`.
+
++ Objective-C
+
+```objective-c
+[imageView sd_setImageWithURL:url
+                    completed:^(UIImage * _Nullable image, NSError * _Nullable error, SDImageCacheType cacheType, NSURL * _Nullable imageURL) {
+    // Grab the combined operation
+    SDWebImageCombinedOperation *operation = [imageView sd_imageLoadOperationForKey:imageView.sd_latestOperationKey];
+    if (![operation isKindOfClass:[SDWebImageCombinedOperation class]]) {
+        return;
+    }
+    // Cast to actual class
+    SDWebImageDownloadToken *token = operation.loaderOperation;
+    if (![token isKindOfClass:[SDWebImageDownloadToken class]]) {
+        return;
+    }
+    // Use the response and metrics
+    NSURLResponse *response = token.response;
+    if ([response isKindOfClass:[NSHTTPURLResponse class]]) {
+        NSLog(@"Response Headers: %@", ((NSHTTPURLResponse *)response).allHeaderFields);
+        NSLog(@"Response Status: %ld", (long)((NSHTTPURLResponse *)response).statusCode);
+    }
+    if (@available(iOS 10.0, *)) {
+        NSURLSessionTaskMetrics *metrics = token.metrics;
+        if (metrics) {
+            NSLog(@"Metrics: %@ download in (%f) seconds", imageURL.absoluteString , metrics.taskInterval.duration);
+        }
+    }
+}];
+```
+
++ Swift
+
+```swift
+imageView.sd_setImage(with: url) { (image, error, _, _) in
+    // Grab the combined operation
+    guard let operation = imageView.sd_imageLoadOperation(forKey: imageView.sd_latestOperationKey) as? SDWebImageCombinedOperation else {
+        return
+    }
+    // Cast to actual class
+    guard let token = operation.loaderOperation as? SDWebImageDownloadToken else {
+        return
+    }
+    // Use the response and metrics
+    let response = token.response
+    if let response = response as? HTTPURLResponse {
+        print("Response Headers: %@", response.allHeaderFields)
+        print("Response Status: %ld", response.statusCode)
+    }
+    if #available(iOS 10.0, *) {
+        if let metrics = token.metrics {
+            print("Metrics: %@ download in (%f) seconds", url.absoluteString , metrics.taskInterval.duration)
+        }
+    }
+}
+```
