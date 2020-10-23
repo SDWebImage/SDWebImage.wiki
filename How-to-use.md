@@ -6,7 +6,6 @@ handled for you, from async downloads to caching management.
 
 ```objective-c
 #import <SDWebImage/UIImageView+WebCache.h>
-
 ...
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath {
@@ -30,12 +29,16 @@ handled for you, from async downloads to caching management.
 ```swift
 import SDWebImage
 ...
-func tableView(tableView: UITableView!, cellForRowAtIndexPath indexPath: NSIndexPath!) -> UITableViewCell! {
-    static let myIdentifier = "MyIdentifier"
-    let cell = tableView.dequeueReusableCellWithIdentifier(myIdentifier, forIndexPath: indexPath) as UITableViewCell
 
-    cell.imageView.sd_setImageWithURL(imageUrl, placeholderImage:placeholderImage)
+func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+    let cell = tableView.dequeueReusableCellWithIdentifier("Cell", forIndexPath: indexPath) as! UITableViewCell
+    cell.textLabel?.text = "Hello World!"
+    cell.imageView?.sd_setImage(
+       with: URL(string: "https://website.com/image/img123.jpg")!,
+       placeholderImage: UIImage(named: "placeholderImage")
+    )
     return cell
+}
 ```
 
 ### Using blocks
