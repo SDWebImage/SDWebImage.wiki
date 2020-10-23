@@ -801,13 +801,13 @@ The default bytes limit on iOS is 60MB (to keep compatible with old version of S
 * Objective-C
 
 ```objective-c
-SDImageCoderHelper.defaultScaleDownLimitBytes = 1000 * 1000 * 4 * 1024 * 1024; // (1000, 1000) pixels
+SDImageCoderHelper.defaultScaleDownLimitBytes = 1000 * 1000 * 4; // (1000, 1000) pixels
 ```
 
 * Swift
 
 ```swift
-SDImageCoderHelper.defaultScaleDownLimitBytes = 1000 * 1000 * 4 * 1024 * 1024 // (1000, 1000) pixels
+SDImageCoderHelper.defaultScaleDownLimitBytes = 1000 * 1000 * 4 // (1000, 1000) pixels
 ```
 
 Note:
