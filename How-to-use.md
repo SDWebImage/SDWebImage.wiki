@@ -31,12 +31,16 @@ import SDWebImage
 ...
 
 func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-    let cell = tableView.dequeueReusableCellWithIdentifier("Cell", forIndexPath: indexPath) as! UITableViewCell
-    cell.textLabel?.text = "Hello World!"
+    let cell = tableView.dequeueReusableCell(withIdentifier: "Cell", forIndexPath: indexPath) as! UITableViewCell
+
+    // Here we use the new provided sd_setImageWithURL: method to load the web image
     cell.imageView?.sd_setImage(
        with: URL(string: "https://www.domain.com/path/to/image.jpg")!,
        placeholderImage: UIImage(named: "placeholder")
     )
+
+    cell.textLabel?.text = "Hello world!"
+
     return cell
 }
 ```
@@ -46,12 +50,25 @@ func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> U
 With blocks, you can be notified about the image download progress and whenever the image retrieval has completed with success or not:
 
 ```objective-c
+
 // Here we use the new provided sd_setImageWithURL: method to load the web image
 [cell.imageView sd_setImageWithURL:[NSURL URLWithString:@"http://www.domain.com/path/to/image.jpg"]
                   placeholderImage:[UIImage imageNamed:@"placeholder.png"]
                          completed:^(UIImage *image, NSError *error, SDImageCacheType cacheType, NSURL *imageURL) {
                                 ... completion code here ...
                              }];
+```
+
+```swift
+
+cell.imageView?.sd_setImage(
+    with: URL(string: "https://website.com/image/img123.jpg")!,
+    placeholderImage: UIImage(named: "placeholderImage"),
+    completed: { [weak self] (image: UIImage?, error: Error?, cacheType: SDImageCacheType, url: URL?) in
+         // ... completion code here ...
+    }
+)
+
 ```
 Note: neither your success nor failure block will be call if your image request is canceled before completion.
 
