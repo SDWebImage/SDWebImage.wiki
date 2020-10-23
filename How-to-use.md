@@ -18,10 +18,10 @@ handled for you, from async downloads to caching management.
     }
 
     // Here we use the new provided sd_setImageWithURL: method to load the web image
-    [cell.imageView sd_setImageWithURL:[NSURL URLWithString:@"http://www.domain.com/path/to/image.jpg"]
-                      placeholderImage:[UIImage imageNamed:@"placeholder.png"]];
+    [cell.imageView sd_setImageWithURL:[NSURL URLWithString:@"https://www.domain.com/path/to/image.jpg"]
+                      placeholderImage:[UIImage imageNamed:@"placeholder"]];
 
-    cell.textLabel.text = @"My Text";
+    cell.textLabel.text = @"Hello World!";
     return cell;
 }
 ```
@@ -34,8 +34,8 @@ func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> U
     let cell = tableView.dequeueReusableCellWithIdentifier("Cell", forIndexPath: indexPath) as! UITableViewCell
     cell.textLabel?.text = "Hello World!"
     cell.imageView?.sd_setImage(
-       with: URL(string: "https://website.com/image/img123.jpg")!,
-       placeholderImage: UIImage(named: "placeholderImage")
+       with: URL(string: "https://www.domain.com/path/to/image.jpg")!,
+       placeholderImage: UIImage(named: "placeholder")
     )
     return cell
 }
