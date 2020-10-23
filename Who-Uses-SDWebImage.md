@@ -27,6 +27,7 @@ Do not hesitate to add yours.
 - [Cinery](https://www.cinery.de)
 - [Cinémur](https://itunes.apple.com/fr/app/cinemur-films-bandes-annonces-et-s%C3%A9ances/id596346457?mt=8) - Le nouveau réflexe cinéma
 - [ClassDojo](https://www.classdojo.com)
+- [CleverTap](https://github.com/CleverTap/clevertap-ios-sdk)
 - [Cloud9 Learning](https://itunes.apple.com/us/app/cloud9-learning/id527207186)
 - [CloudMall](https://apps.apple.com/us/app/cloudmall/id1438492356) - Match Your Insta Style
 - [Cluster](https://getcluster.com) - Privately share special moments with friends and family
