@@ -781,14 +781,16 @@ To use thumbnail decoding, you can just use the context option, to pass the desi
 * Objective-C
 
 ```objective-c
-CGSize thumbnailSize = CGSizeMake(200, 200); // Thumbnail will bounds to (200,200)
+CGFloat scale = UIScreen.mainScreen.scale; // Will be 2.0 on 6/7/8 and 3.0 on 6+/7+/8+ or later
+CGSize thumbnailSize = CGSizeMake(200 * scale, 200 * scale); // Thumbnail will bounds to (200,200) points
 [imageView sd_setImageWithURL:url placeholderImage:nil options:0 context:@{SDWebImageContextImageThumbnailPixelSize : @(thumbnailSize)];
 ```
 
 * Swift
 
 ```swift
-let thumbnailSize = CGSize(width: 200, height: 200) // Thumbnail will bounds to (200,200)
+let scale = UIScreen.main.scale // Will be 2.0 on 6/7/8 and 3.0 on 6+/7+/8+ or later
+let thumbnailSize = CGSize(width: 200 * scale, height: 200 * scale) // Thumbnail will bounds to (200,200) points
 imageView.sd_setImage(with: url, placeholderImage: nil, context: [.imageThumbnailPixelSize : thumbnailSize])
 ```
 
