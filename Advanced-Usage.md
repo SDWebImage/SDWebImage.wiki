@@ -81,17 +81,92 @@ SDWebImage does not enable full GIF decoding/encoding for all `UIImageView` by d
 
 For macOS, `NSImage` supports built-in GIF decoding. However, the frame duration is limit to 50ms and may not correctly rendering some GIF images. However, if you enable GIF coder, we will use a subclass of `NSBitmapImageRep` to fix the frame duration to match the standard way modern browsers rendering GIF images. See #2223 for more detail.
 
+For SDWebImage 5.x, we provide the GIF coder by default. We suggest user use `SDAnimatedImageView` for GIF playback, which is much more efficient compared to `UIImageView`.
+
 * Objective-C
 
 ```objective-c
-[[SDWebImageCodersManager sharedInstance] addCoder:[SDWebImageGIFCoder sharedCoder]];
+[SDWebImageCodersManager.sharedManager addCoder:SDWebImageGIFCoder.sharedCoder];
 ```
 
 * Swift
 
 ```swift
-SDWebImageCodersManager.sharedInstance().addCoder(SDWebImageGIFCoder.shared())
+SDWebImageCodersManager.shared.addCoder(SDWebImageGIFCoder.shared)
 ```
+
+##### Limitation
+
++ Nothing. But GIF does not supports alpha channel. If you need full alpha animation, try considerate APNG/AWebP and other formats.
+
+#### APNG Coder
+
+SDWebImage from v5.0.0, provide the built-in [APNG]() support via `SDWebImageAPNGCoder`. The default coders manager contains APNG coder as well. If not, you can added by yourself:
+
+* Objective-C
+
+```objective-c
+[SDWebImageCodersManager.sharedManager addCoder:SDWebImageAPNGCoder.sharedCoder];
+```
+
+* Swift
+
+```swift
+SDWebImageCodersManager.shared.addCoder(SDWebImageAPNGCoder.shared)
+```
+
+Note: For SDWebImage 4.x, you can use the third-party implementation maintained by SDWebImage org: [SDWebImageAPNGCoder](https://github.com/SDWebImage/SDWebImageAPNGCoder). 5.x does not need this coder plugin.
+
+##### Limitation
+
++ on macOS 10.13.4 and below, the APNG encoder encoding feature does not works as expected. The animation will loss and can be only rendered as static PNG images on other platform. Apple fix this on macOS 10.13.4. See #2952 and Radar FB5350343
+
+#### HEIC Coder
+
+SDWebImage from v5.2.0 supports iOS 13's built-in HEIC animated image format support. The default coders manager does not contains HEIC coder, you can added this by yourself: 
+
+* Objective-C
+
+```objective-c
+[SDWebImageCodersManager.sharedManager addCoder:SDWebImageHEICCoder.sharedCoder];
+```
+
+* Swift
+
+```swift
+SDWebImageCodersManager.shared.addCoder(SDWebImageHEICCoder.shared)
+```
+
+Note: For iOS 12 and below user, you can use the third-party implementation maintained by SDWebImage org: [SDWebImageHEIFCoder](https://github.com/SDWebImage/SDWebImageHEIFCoder).
+
+##### Limitation
+
++ iOS 13's HEIC decoder, have bad performance on decoding large HEIC animated images, the same as Safari on iOS. See #2854
++ iOS 13's HEIC encoder, will loss the frame duration for each frames. See #3120
++ iOS 13's HEIC encoder, have bad performance on encoding large HEIC animated images. We suggest to do encoding on Image Server site, not client.
+
+#### AWebP Coder
+
+SDWebImager from v5.9.0 supports iOS 14's built-in WebP animated image format support. The default coders manager does not contains AWebP coder, you can added this by yourself:
+
+* Objective-C
+
+```objective-c
+[SDWebImageCodersManager.sharedManager addCoder:SDWebImageAWebPCoder.sharedCoder];
+```
+
+* Swift
+
+```swift
+SDWebImageCodersManager.shared.addCoder(SDWebImageAWebPCoder.shared)
+```
+
+Note: For iOS 13 and below user, you can use the third-party implementation maintained by SDWebImage org: [SDWebImageWebPCoder](https://github.com/SDWebImage/SDWebImageWebPCoder).
+
+##### Limitation
+
++ iOS 14's AWebP coder, have bad performance on decoding large AWebP images, the more frames we decode, we longer time we spent. See #3132
++ iOS 14's AWebP coder does not supports encoding. For encoding, you still need [SDWebImageWebPCoder](https://github.com/SDWebImage/SDWebImageWebPCoder)
 
 #### Coder Usage
 
