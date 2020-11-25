@@ -2,7 +2,7 @@ This section will introduce some advancend usages for SDWebImage. You can find t
 
 ### Custom Download Operation (4.0)
 
-Custom download operation is a way to custom some specify logic for advanced usage. Mostly you don't need to do this because we have many configurations to control the behavior for download. Only if you find no way to achieve your goal, you can create a subclass of `NSOperation` which conforms to `SDWebImageDownloaderOperation` protocol. However, the best practice is to subclass `SDWebImageDownloaderOperation` directly and override some functions because some protocol method is not easy to implement.
+Custom download operation is a way to custom some specify logic for advanced usage. Mostly you don't need to do this because we have many configurations to control the behavior for download. Only if you find no way to achieve your goal, you can create a subclass of `NSOperation` which conforms to `SDWebImageDownloaderOperation` protocol. However, the best practice is subclassing `SDWebImageDownloaderOperation` directly and override some functions because some protocol method is not easy to implement.
 
 * Objective-C
 
@@ -101,7 +101,7 @@ SDWebImageCodersManager.shared.addCoder(SDWebImageGIFCoder.shared)
 
 #### APNG Coder
 
-SDWebImage from v5.0.0, provide the built-in [APNG]() support via `SDWebImageAPNGCoder`. The default coders manager contains APNG coder as well. If not, you can added by yourself:
+SDWebImage from v5.0.0, provide the built-in APNG support via `SDWebImageAPNGCoder`. The default coders manager contains APNG coder as well. If not, you can add by yourself:
 
 * Objective-C
 
@@ -123,7 +123,7 @@ Note: For SDWebImage 4.x, you can use the third-party implementation maintained 
 
 #### HEIC Coder
 
-SDWebImage from v5.2.0 supports iOS 13's built-in HEIC animated image format support. The default coders manager does not contains HEIC coder, you can added this by yourself: 
+SDWebImage from v5.2.0 supports iOS 13's built-in HEIC animated image format support. The default coders manager does not contains HEIC coder, you can add this by yourself: 
 
 * Objective-C
 
@@ -147,7 +147,7 @@ Note: For iOS 12 and below user, you can use the third-party implementation main
 
 #### AWebP Coder
 
-SDWebImager from v5.9.0 supports iOS 14's built-in WebP animated image format support. The default coders manager does not contains AWebP coder, you can added this by yourself:
+SDWebImager from v5.9.0 supports iOS 14's built-in WebP animated image format support. The default coders manager does not contains AWebP coder, you can add this by yourself:
 
 * Objective-C
 
@@ -184,6 +184,22 @@ Note: For iOS 13 and below user, you can use the third-party implementation main
 ```swift
 // Add WebP support, do this just after launching (AppDelegate)
 SDImageCodersManager.shared.addCoder(SDImageWebPCoder.shared)
+```
+
+##### Remove Coder
+
+* Objective-C
+
+```objective-c
+// Remove APNG support, do this just after launching (AppDelegate)
+[SDImageCodersManager.sharedManager removeCoder:SDImageAPNGCoder.shared];
+```
+
+* Swift
+
+```swift
+// Remove APNG support, do this just after launching (AppDelegate)
+SDImageCodersManager.shared.removeCoder(SDImageAPNGCoder.shared)
 ```
 
 ##### Decoding
