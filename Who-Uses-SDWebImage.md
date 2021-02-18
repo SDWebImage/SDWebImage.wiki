@@ -53,6 +53,7 @@ Do not hesitate to add yours.
 - [Evil Apples](https://itunes.apple.com/us/app/evil-apples-filthy-adult-card/id645705454)
 - [FMap](https://itunes.apple.com/au/app/fmap/id640082822?mt=8)
 - [Facebook](https://itunes.apple.com/us/app/facebook/id284882215) (Almost embedded app since iOS 6)
+- [Find](https://apps.apple.com/app/find-command-f-for-camera/id1506500202) - Find text in real life
 - [Finger--掌上音乐教师](https://www.finger66.com)
 - [Firebase](https://firebase.google.com/docs/storage/ios/download-files#downloading_images_with_firebaseui)
 - [Fit-Stitch: Visually Track Your Progress](http://www.fit-stitch.com/)
