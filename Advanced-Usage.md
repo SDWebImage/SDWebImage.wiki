@@ -540,6 +540,33 @@ let imageView: UIImageView
 imageView.sd_setImage(with: url, placeholderImage: nil, context: [.imageTransformer: transformer])
 ```
 
+During image loading, the image trasnforming is processed inside `SDWebImageManager` class, not the `SDWebImageDownloader`. So, if you want to directly download an image and do transforming, without any cacheing, DO NOT use `SDWebImageDownloader`. Instead, pass the `.fromLoaderOnly` to `SDWebImageManager` to achieve the same effect.
+
++ Objective-C:
+
+```objectivec
+id<SDImageTransformer> transformer = [SDImageResizingTransformer transformerWithSize:CGSizeMake(300, 300) scaleMode:SDImageScaleModeFill];
+[SDWebImageManager.sharedManager loadImageWithURL:url
+    options:self.options
+    progress:nil
+    completed:^(UIImage * _Nullable image, NSData * _Nullable data, NSError * _Nullable error, SDImageCacheType cacheType, BOOL finished, NSURL * _Nullable imageURL) {
+        // the `image` is resized
+}];
+```
+
++ Swift: 
+
+```swift
+let transformer = SDImageResizingTransformer(size: CGSize(300, 300), scaleMode: .fill)
+SDWebImageManager.shared.loadImage(
+    with: url,
+    options: [.fromLoaderOnly],
+    progress: nil
+    completed: { [weak self] (image, data, error, cacheType, finished, url) in
+        // the `image` is resized
+    }
+)
+```
 
 #### Image Extensions
 
