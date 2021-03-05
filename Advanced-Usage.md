@@ -491,7 +491,7 @@ Image transformer is the feature, that allows you to do some [Image Process](htt
 
 The different with this and [Image Coder](https://github.com/rs/SDWebImage/wiki/Advanced-Usage#custom-coder-420) is that image coder is focused on the decoding from compressed image format data (JPEG/PNG/WebP) to the image memory representation (typically `UIImage/NSImage`). But image transformer is focused on the **input** and **output** of image memory representation.
 
-#### Usage
+#### Transformer Usage
 
 For basic image transformer. It should conforms to `SDImageTransformer` protocol. We provide many common built-in transformers for list below, which supports iOS/tvOS/macOS/watchOS all Apple platforms. You can also create your own with the custom protocol.
 
@@ -522,6 +522,8 @@ let transformer2 = SDImageRotationTransformer(angle: .pi / 4, fitSize: true)
 let pipelineTransformer = SDImagePipelineTransformer(transformers: [transformer1, transformer2])
 ```
 
+#### Transformer during loading
+
 To apply a transformer for image requests, provide the context arg with you transformer, or you can specify a default transformer for image manager level to process all the image requests from that manager.
 
 + Objective-C:
@@ -540,14 +542,15 @@ let imageView: UIImageView
 imageView.sd_setImage(with: url, placeholderImage: nil, context: [.imageTransformer: transformer])
 ```
 
-During image loading, the image trasnforming is processed inside `SDWebImageManager` class, not the `SDWebImageDownloader`. So, if you want to directly download an image and do transforming, without any cacheing, DO NOT use `SDWebImageDownloader`. Instead, pass the `.fromLoaderOnly` to `SDWebImageManager` to achieve the same effect.
+During image loading, the image trasnforming is processed inside `SDWebImageManager` class, not the `SDWebImageDownloader`. So, if you want to directly download an image and do transforming, without any cacheing, DO NOT use `SDWebImageDownloader`. Instead, pass the `.fromLoaderOnly` (which disable the cache query step) and `.storeCacheType = SDImageCacheType.None.rawValue` (which disable the cache store step) to `SDWebImageManager` to achieve the same effect.
 
 + Objective-C:
 
 ```objectivec
 id<SDImageTransformer> transformer = [SDImageResizingTransformer transformerWithSize:CGSizeMake(300, 300) scaleMode:SDImageScaleModeFill];
 [SDWebImageManager.sharedManager loadImageWithURL:url
-    options:self.options
+    options:SDWebImageFromLoaderOnly
+    context:@{SDWebImageContextStoreCacheType: @(SDImageCacheTypeNone)}
     progress:nil
     completed:^(UIImage * _Nullable image, NSData * _Nullable data, NSError * _Nullable error, SDImageCacheType cacheType, BOOL finished, NSURL * _Nullable imageURL) {
         // the `image` is resized
@@ -561,6 +564,7 @@ let transformer = SDImageResizingTransformer(size: CGSize(300, 300), scaleMode: 
 SDWebImageManager.shared.loadImage(
     with: url,
     options: [.fromLoaderOnly],
+    context: [.storeCacheType: SDImageCacheType.None.rawValue]
     progress: nil
     completed: { [weak self] (image, data, error, cacheType, finished, url) in
         // the `image` is resized
