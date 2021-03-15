@@ -868,7 +868,7 @@ Animated Player also has small details control like playback rate, frame skip, e
 
 ### Data Decryptor (5.3.0)
 
-Sometime, you want to load image contents with is encrypted. Such as AES/DES/Base64 algorithm. For previous release, you have to write [custom operation](#custom-download-operation-40) and complicated code for this task.
+Sometime, you want to load image contents that are encrypted. Such as AES/DES/Base64 algorithm. For previous release, you have to write [custom operation](#custom-download-operation-40) and complicated code for this task.
 
 From 5.3.0, we provide a simple solution, to write a custom handler block to decrypt the original image data. Then we process it as the default download and decoding part. For example, a base64 image data decryptor:
 
