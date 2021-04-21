@@ -126,7 +126,7 @@ SDWebImageManager.shared.loadImage(
 
 ```objectivec
 NSArray<NSURL> *imageURLs;
-[SDWebImagePrefetcher.sharedImagePrefetcher] prefetchURLs:imageURLs progress:^(NSUInteger noOfFinishedUrls, NSUInteger noOfTotalUrls) {
+[SDWebImagePrefetcher.sharedImagePrefetcher prefetchURLs:imageURLs progress:^(NSUInteger noOfFinishedUrls, NSUInteger noOfTotalUrls) {
     // prefetch progress changed
 } completed:^(NSUInteger noOfFinishedUrls, NSUInteger noOfSkippedUrls) {
     // all provided urls prefetched
