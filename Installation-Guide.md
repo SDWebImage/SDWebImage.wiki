@@ -235,7 +235,7 @@ For Xcode Project, you can put it inside your App Project.
 
 To use SDWebImage, you should link the `SDWebImage` target.
 
-Go to your App/Framework target's `General` page. Then click `Lined Frameworks and Libraries`, and add the `SDWebImage.framework` or `libSDWebImage.a` (Depends on your use case).
+Go to your App/Framework target's `General` page. Then click `Linked Frameworks and Libraries`, and add the `SDWebImage.framework` or `libSDWebImage.a` (Depends on your use case).
 
 Then all things done.
 
