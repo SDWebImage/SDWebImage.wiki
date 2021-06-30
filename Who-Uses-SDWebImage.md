@@ -162,7 +162,7 @@ Do not hesitate to add yours.
 - [Shopwave](http://getshopwave.com/)
 - [SimplePrints](https://itunes.apple.com/us/app/create-photo-books-simple/id548773050?mt=8)
 - [Slack](https://itunes.apple.com/us/app/slack-team-communication/id618783545?mt=8)
-- [Smart Post](http://pyraego.com)
+- [Smart Post](https://apps.apple.com/us/app/smart-post-mobile/id591683237)
 - [Smart Weather](https://itunes.apple.com/us/app/smart-weather/id662949357?l=es&ls=1&mt=8)
 - Smule for [Magic Piano](https://itunes.apple.com/us/app/magic-piano-by-smule/id421254504?mt=8&at=10l3Lc&app=itunes&ct=web_AppPage_PianoiOS&ls=1), [Sing! Karaoke](https://itunes.apple.com/us/app/sing!-karaoke-by-smule/id509993510?mt=8&at=10l3Lc&app=itunes&ct=web_AppPage_SingiOS&ls=1) , [Autorap](https://itunes.apple.com/us/app/autorap-by-smule/id524299475?mt=8&at=10l3Lc&app=itunes&ct=web_AppPage_AutoRapiOS&ls=1), [Guitar](https://itunes.apple.com/us/app/guitar!-by-smule/id632353530?mt=8&at=10l3Lc&app=itunes&ct=web_AppPage_GuitariOS&ls=1)
 - [Social Dummy](https://itunes.apple.com/gb/app/social-dummy/id610088272?mt=8)
