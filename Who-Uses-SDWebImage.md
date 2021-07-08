@@ -131,6 +131,8 @@ Do not hesitate to add yours.
 - [Passwird Deals](https://itunes.apple.com/us/app/passwirddeals/id517165629)
 - [PalmTree Studios](https://www.palmtree.studio/)
 - [PatientReach](https://itunes.apple.com/us/app/patientreach-mobile/id894164116?mt=8) - Practice to Patient secure messages, appointment management, and online payments.
+- [PayPal](https://apps.apple.com/us/app/paypal/id283646709)
+- [Paytm](https://apps.apple.com/in/app/paytm-upi-payments-recharge/id473941634)
 - [Peech](https://apps.apple.com/us/app/peech-all-articles-in-audio/id1429704005)
 - [Peeps](https://itunes.apple.com/us/app/peeps/id881444366)
 - [Pilots Atlas](https://www.pilotsatlas.com)
