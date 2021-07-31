@@ -17,7 +17,7 @@ You can check some public coder plugin here for image format which is not availa
 | [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) | [SDWebImageSVGKitPlugin](https://github.com/SDWebImage/SDWebImageSVGKitPlugin) (Deprecated, use SVGKit) | `.SVG` | Y | Y | N | N | Y (Vector from v1.1.0) |
 | [PDF](https://en.wikipedia.org/wiki/PDF) | [SDWebImagePDFCoder](https://github.com/SDWebImage/SDWebImagePDFCoder) | `.PDF` | Y | Y (from v0.3) | N | N | Y (Vector from v0.6.0) |
 | [FLIF](https://flif.info/) | [SDWebImageFLIFCoder](https://github.com/SDWebImage/SDWebImageFLIFCoder) | `.FLIF` = 14 | Y | Y | Y | Y | N |
-| [AVIF](https://aomediacodec.github.io/av1-avif) | [SDWebImageAVIFCoder](https://github.com/SDWebImage/SDWebImageAVIFCoder) | `.AVIF` = 15 | Y | Y (from v0.2) | N | N | N |
+| [AVIF](https://aomediacodec.github.io/av1-avif) | [SDWebImageAVIFCoder](https://github.com/SDWebImage/SDWebImageAVIFCoder) | `.AVIF` = 15 | Y | Y (from v0.2) | Y (from v0.9.0) | N | N |
 | [Lottie](https://airbnb.design/lottie/) | [SDWebImageLottieCoder](https://github.com/SDWebImage/SDWebImageLottieCoder) | `.lottie` = 16 | Y | N | Y | N | Y |
 | [Lottie](https://airbnb.design/lottie/) | [SDWebImageLottiePlugin](https://github.com/SDWebImage/SDWebImageLottiePlugin) | `.lottie` = 16 | Y | N | Y | N | N (Vector) |
 
