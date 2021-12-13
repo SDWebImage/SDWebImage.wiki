@@ -70,7 +70,7 @@ cell.imageView?.sd_setImage(
 )
 
 ```
-Note: neither your success nor failure block will be call if your image request is canceled before completion.
+Note: neither your success nor failure block will be called if your image request is canceled before completion.
 
 ### Using SDWebImageManager
 
