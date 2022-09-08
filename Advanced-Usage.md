@@ -65,7 +65,7 @@ MyWebImageCoder *coder = [MyWebImageCoder new];
 
 ```swift
 let coder = MyWebImageCoder()
-SDWebImageCodersManager.sharedInstance().addCoder(coder)
+SDImageCodersManager.sharedInstance().addCoder(coder)
 ```
 
 #### Coder Plugin List
@@ -92,7 +92,7 @@ For SDWebImage 5.x, we provide the GIF coder by default. We suggest user use `SD
 * Swift
 
 ```swift
-SDWebImageCodersManager.shared.addCoder(SDWebImageGIFCoder.shared)
+SDImageCodersManager.shared.addCoder(SDWebImageGIFCoder.shared)
 ```
 
 ##### Limitation
@@ -112,7 +112,7 @@ SDWebImage from v5.0.0, provide the built-in APNG support via `SDWebImageAPNGCod
 * Swift
 
 ```swift
-SDWebImageCodersManager.shared.addCoder(SDWebImageAPNGCoder.shared)
+SDImageCodersManager.shared.addCoder(SDWebImageAPNGCoder.shared)
 ```
 
 Note: For SDWebImage 4.x, you can use the third-party implementation maintained by SDWebImage org: [SDWebImageAPNGCoder](https://github.com/SDWebImage/SDWebImageAPNGCoder). 5.x does not need this coder plugin.
@@ -134,7 +134,7 @@ SDWebImage from v5.2.0 supports iOS 13's built-in HEIC animated image format sup
 * Swift
 
 ```swift
-SDWebImageCodersManager.shared.addCoder(SDWebImageHEICCoder.shared)
+SDImageCodersManager.shared.addCoder(SDWebImageHEICCoder.shared)
 ```
 
 Note: For iOS 12 and below user, you can use the third-party implementation maintained by SDWebImage org: [SDWebImageHEIFCoder](https://github.com/SDWebImage/SDWebImageHEIFCoder).
