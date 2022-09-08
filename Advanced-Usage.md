@@ -158,7 +158,7 @@ SDWebImager from v5.9.0 supports iOS 14's built-in WebP animated image format su
 * Swift
 
 ```swift
-SDWebImageCodersManager.shared.addCoder(SDWebImageAWebPCoder.shared)
+SDImageCodersManager.shared.addCoder(SDImageAWebPCoder.shared)
 ```
 
 Note: For iOS 13 and below user, you can use the third-party implementation maintained by SDWebImage org: [SDWebImageWebPCoder](https://github.com/SDWebImage/SDWebImageWebPCoder).
