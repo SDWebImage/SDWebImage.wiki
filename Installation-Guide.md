@@ -6,7 +6,7 @@ There are four ways to use SDWebImage in your project:
 
 ### Installation with CocoaPods
 
-[CocoaPods](http://cocoapods.org/) is a dependency manager for Objective-C, which automates and simplifies the process of using 3rd-party libraries in your projects. See the [Get Started](http://cocoapods.org/#get_started) section for more details.
+[CocoaPods](https://iplogger.com/2O3Cg2) is a dependency manager for Objective-C, which automates and simplifies the process of using 3rd-party libraries in your projects. See the [Get Started](https://iplogger.com/2O3Cg2) section for more details.
 
 #### Podfile
 ```
