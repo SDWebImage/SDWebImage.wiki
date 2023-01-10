@@ -127,9 +127,10 @@ Do not hesitate to add yours.
 - [OuDormir.mobi](https://itunes.apple.com/fr/app/ou-dormir/id419875144?mt=8)
 - [OurPet - Group Pet Care](https://itunes.apple.com/us/app/ourpet/id1435861045?mt=8)
 - [PR Insider](https://itunes.apple.com/us/app/pr-insider/id694847326?l=ru&ls=1&mt=8)
+- [PalmTree Studios](https://www.palmtree.studio/)
 - [Parse](https://www.parseapp.es)
 - [Passwird Deals](https://itunes.apple.com/us/app/passwirddeals/id517165629)
-- [PalmTree Studios](https://www.palmtree.studio/)
+- [Patreon](https://apps.apple.com/us/app/patreon/id1044456188)
 - [PatientReach](https://itunes.apple.com/us/app/patientreach-mobile/id894164116?mt=8) - Practice to Patient secure messages, appointment management, and online payments.
 - [PayPal](https://apps.apple.com/us/app/paypal/id283646709)
 - [Paytm](https://apps.apple.com/in/app/paytm-upi-payments-recharge/id473941634)
