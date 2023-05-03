@@ -24,13 +24,13 @@ After you create a custom download operation class, you can now tell the downloa
 * Objective-C
 
 ```objective-c
-[[SDWebImageDownloader sharedDownloader] setOperationClass:[MyWebImageDownloaderOperation class]];
+[[SDWebImageDownloader sharedDownloader].config setOperationClass:[MyWebImageDownloaderOperation class]];
 ```
 
 * Swift
 
 ```swift
-SDWebImageDownloader.shared().setOperationClass(MyWebImageDownloaderOperation.self)
+SDWebImageDownloader.shared().config.setOperationClass(MyWebImageDownloaderOperation.self)
 ```
 
 ### Custom Coder (4.2.0)
