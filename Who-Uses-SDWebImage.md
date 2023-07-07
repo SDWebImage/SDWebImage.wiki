@@ -267,3 +267,4 @@ Do not hesitate to add yours.
 - [OrderEra](itms-apps://itunes.apple.com/app/id1271509188)
 - [SEPHORA](https://apps.apple.com/cn/app/丝芙兰sephora/id561859697?mt=8)
 - [Я дома](https://apps.apple.com/ru/app/я-дома-аренда-квартир/id1505246869) - Аренда недвижимости в Москве и Подмосковье
+- [Panda Image Converter](https://apps.apple.com/us/app/Panda%20Image%20Converter/id6443973883?mt=12)
