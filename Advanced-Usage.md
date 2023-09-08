@@ -163,7 +163,7 @@ SDImageCodersManager.shared.addCoder(SDImageAWebPCoder.shared)
 
 Note:
 
-1. The AWebP render logic from Apple's ImageIO is a little different from Google's WebP standard, which may cause some render issue for specified AWebP (which use the `dispose_method`, you can use `webpmux -info` command line to check that). See https://github.com/SDWebImage/SDWebImage/issues/3558
+1. The AWebP render logic from Apple's ImageIO is a little different from Google's WebP standard, which may cause some render issue for specified AWebP (which use the `blend_mode == WEBP_MUX_BLEND`, you can use `webpmux -info` command line to check that). See https://github.com/SDWebImage/SDWebImage/issues/3558
 2. For iOS 13 and below user (or if you're care about performance/render), you can use the third-party implementation maintained by SDWebImage org: [SDWebImageWebPCoder](https://github.com/SDWebImage/SDWebImageWebPCoder).
 
 ##### Limitation
