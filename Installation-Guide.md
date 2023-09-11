@@ -91,7 +91,7 @@ On Xcode 10, this step only build frameworks and placing them in `build` directo
 
 You can also use the shell script to build xcframework, run the following below:
 
-1. Check your command line choose the correct Xcode version:
+1. Check your command line Xcode version
 
 ```
 sudo xcode-select -s /path/to/Xcode.app
