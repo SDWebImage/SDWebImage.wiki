@@ -115,7 +115,7 @@ export DEVELOPER_DIR=/path/to/Xcode.app/Contents/Developer
 ./Scripts/create-xcframework.sh
 ```
 
-Note: The `maccatalyst` variant framework does not embed into XCFramework because of Xcode's toolchain issues, you need to distribute it by yourself.
+If you need any advanced XCFramework customization, edit the script and xcconfig by yourself :)
 
 ### Build SDWebImage as Framework or Static Library
 
