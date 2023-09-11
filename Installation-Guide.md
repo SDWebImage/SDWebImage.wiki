@@ -89,6 +89,34 @@ To build xcframework, you can clone the repo and open `SDWebImage.xcodeproj`, ch
 
 On Xcode 10, this step only build frameworks and placing them in `build` directory, without producing a `xcframework` product.
 
+You can also use the shell script to build xcframework, run the following below:
+
+1. Check your command line choose the correct Xcode version:
+
+```
+sudo xcode-select -s /path/to/Xcode.app
+```
+
+or
+
+```
+export DEVELOPER_DIR=/path/to/Xcode.app/Contents/Developer
+```
+
+2. Run the script to build frameworks
+
+```
+./Scripts/build-frameworks.sh
+```
+
+3. Run the script to merge XCFramework
+
+```
+./Scripts/create-xcframework.sh
+```
+
+Note: The `maccatalyst` variant framework does not embed into XCFramework because of Xcode's toolchain issues, you need to distribute it by yourself.
+
 ### Build SDWebImage as Framework or Static Library
 
 For most user, to use SDWebImage, just need to build SDWebImage source code into a framework or static library.
