@@ -94,6 +94,7 @@ Do not hesitate to add yours.
 - [Life360](https://itunes.apple.com/us/app/life360-family-friends-locator/id384830320?mt=8) Life360 Family and Friends Locator
 - [Lifesum](https://itunes.apple.com/us/app/lifesum-lifestyle-tracker/id286906691?mt=8)
 - [Liker](https://itunes.apple.com/ca/app/liker-a-facebook-client/id543205771)
+- [LineTime](https://apps.apple.com/us/app/linetime-for-disneyland/id1462481042) - Disneyland ride wait times app
 - [LinkedIn](https://itunes.apple.com/us/app/linkedin/id288429040?mt=8)
 - [LinkVault](https://apps.apple.com/us/app/linkvault/id1592234033) - Mobile web link organizer
 - [Lish](http://lishfood.com) - Seattle meal delivery from local chefs
