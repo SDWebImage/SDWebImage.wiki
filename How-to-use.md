@@ -287,7 +287,7 @@ let requestModifier = SDWebImageDownloaderRequestModifier { (request) -> URLRequ
         return mutableRequest
     }
     return request
-};
+}
 SDWebImageDownloader.shared.requestModifier = requestModifier
 ```
 
