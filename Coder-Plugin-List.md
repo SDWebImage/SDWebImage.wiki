@@ -21,7 +21,7 @@ You can check some public coder plugin here for image format which is not availa
 | [AVIF](https://aomediacodec.github.io/av1-avif) | [SDWebImageAVIFCoder](https://github.com/SDWebImage/SDWebImageAVIFCoder) | `.AVIF` = 15 | Y | Y (from v0.2) | Y (from v0.9.0) | N | N |
 | [Lottie](https://airbnb.design/lottie/) | [SDWebImageLottieCoder](https://github.com/SDWebImage/SDWebImageLottieCoder) | `.lottie` = 16 | Y | N | Y | N | Y (Bitmap) |
 | [Lottie](https://airbnb.design/lottie/) | [SDWebImageLottiePlugin](https://github.com/SDWebImage/SDWebImageLottiePlugin) | `.lottie` = 16 | Y | N | Y | N | N (Vector) |
-| [JPEG-XL](https://jpegxl.info/) | [SDWebImageJPEGXLCoder](https://github.com/SDWebImage/SDWebImageJPEGXLCoder) | `.jpegxl` = 17 | Y | Y(from v0.2) | Y | N | Y |
+| [JPEG-XL](https://jpegxl.info/) | [SDWebImageJPEGXLCoder](https://github.com/SDWebImage/SDWebImageJPEGXLCoder) | `.jpegxl` = 17 | Y | Y (from v0.2) | Y | N | Y |
 
 ## Community contribution (Welcome !)
 | Format | Repo | Format Code | Decode | Encode | Animation | Vector |
