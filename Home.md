@@ -33,4 +33,4 @@
 * [Change Log](https://github.com/SDWebImage/SDWebImage/blob/master/CHANGELOG.md)
 
 ## External Resources
-[DeepWiki](https://deepwiki.com/SDWebImage/SDWebImage/)
+* [DeepWiki](https://deepwiki.com/SDWebImage/SDWebImage/)
