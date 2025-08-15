@@ -159,6 +159,7 @@ Do not hesitate to add yours.
 - [RealtyMoz](http://jinibot.com/jinibot-llc-develops-cutting-edge-first-of-its-kind-real-estate-app-for-the-cloud/) (Cloud based real estate app)
 - [Reffind](https://itunes.apple.com/au/app/reffind/id908614584?mt=8) Find the people you need through the people you trust - Employee Referral App
 - [Rent the Runway](http://www.renttherunway.com) - Designer dress and accessory rentals.
+- [Retro](https://apps.apple.com/app/id6443709020) The social network
 - [Retro](https://itunes.apple.com/us/app/retro-for-instagram/id719610790?mt=8) Instagram client for iPad
 - [Reveal](https://itunes.apple.com/app/reveal-share-earn-explore/id903546571?ls=1&mt=8)
 - [Riders](https://ride.rs)
